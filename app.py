@@ -33,6 +33,7 @@ def add_film():
         return redirect("/")
     return render_template("add.html")
 
+
 @app.route("/delete/<int:film_id>")
 def delete_film(film_id):
     conn = get_db_connection()
@@ -41,5 +42,8 @@ def delete_film(film_id):
     conn.close()
     return redirect("/")
 
+
 if __name__ == "__main__":
     app.run(debug=True)
+
+
